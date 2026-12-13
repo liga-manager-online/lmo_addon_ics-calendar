@@ -432,7 +432,7 @@ if (!$ics_ligen) { ?>
    <span class="klein abo"><?php echo ics_h($ics_abo_link); ?></span></p>
 <?php
             if (is_file(PATH_TO_LMO . '/help/pages/de/addons/ics.md')) { ?>
-<p class="klein"><a href="<?php echo ics_h(URL_TO_LMO . '/help/index.html#addon-ics'); ?>" target="_blank" rel="noopener"><?php echo ics_h($ics_x(25)); ?></a></p>
+<p class="klein"><a href="<?php echo ics_h('https://liga-manager-online.github.io/#addon-ics'); ?>" target="_blank" rel="noopener"><?php echo ics_h($ics_x(25)); ?></a></p>
 <?php
             } ?>
 <h2 style="font-size:1.05em"><?php echo ics_h($ics_x(14)); ?>: <?php echo count($ics_spiele); ?></h2>
