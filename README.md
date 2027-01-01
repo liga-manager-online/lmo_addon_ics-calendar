@@ -1,5 +1,9 @@
 # Addon ICS – Spielplan als Kalenderdatei
 
+[![GitHub release](https://img.shields.io/github/release/liga-manager-online/lmo_addon_ics-calendar?include_prereleases=&sort=semver&color=blue)](https://github.com/liga-manager-online/lmo_addon_ics-calendar/releases/)
+[![download-badge](https://img.shields.io/github/downloads/liga-manager-online/lmo_addon_ics-calendar/total.svg?style=flat-square "Download status")](https://github.com/liga-manager-online/lmo_addon_ics-calendar/releases/latest "Download status")
+[![Donate](https://img.shields.io/badge/-Buy%20me%20a%20coffee-brown.svg)](https://paypal.me/LMOforum)
+
 Das Addon erzeugt aus einer LMO-Liga eine **ICS-Kalenderdatei** (Liga wählen → Team wählen → Download oder Kalender-Abo). Es baut auf dem Script `lmo_json2ics.php` auf, liest die Daten aber direkt über die LMO-Kernlogik (`lmo-openfile.php`, wie die JSON-API). Die JSON-API-Erweiterung wird dafür **nicht** benötigt, und es gibt keinen Selbstabruf per HTTP.
 
 ## Dateien
