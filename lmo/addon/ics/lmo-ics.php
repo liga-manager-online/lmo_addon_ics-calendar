@@ -36,9 +36,9 @@
 
 require_once(__DIR__ . '/../../init.php');
 
-// Version des Addons (gleich wie "version" in composer.json)
+// Version des Addons (Quelle: "version" in composer.json)
 if (!defined('ICS_VERSION')) {
-    define('ICS_VERSION', '1.2.0');
+    define('ICS_VERSION', function_exists('lmo_addon_version') ? lmo_addon_version('ics', '1.2.0') : '1.2.0');
 }
 
 // ---------------------------------------------------------------------------
