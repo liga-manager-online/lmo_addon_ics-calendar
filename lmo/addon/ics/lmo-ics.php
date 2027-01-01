@@ -36,6 +36,11 @@
 
 require_once(__DIR__ . '/../../init.php');
 
+// Version des Addons (gleich wie "version" in composer.json)
+if (!defined('ICS_VERSION')) {
+    define('ICS_VERSION', '1.2.0');
+}
+
 // ---------------------------------------------------------------------------
 // Hilfsfunktionen
 // ---------------------------------------------------------------------------
