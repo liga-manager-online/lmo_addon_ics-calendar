@@ -41,7 +41,7 @@ Bestehende Ligen haben den Link zunächst **aus**; der Administrator schaltet ih
 
 ## Hilfeseite
 
-Die Hilfeseite **„ICS-Kalender"** (Deutsch, English, Español, Français, Nederlands) ist Teil der Hilfe des aktuellen LMO und wird mit dem LMO ausgeliefert: Was ist der Unterschied zwischen Download und Abo, und wie wird der `webcal://`-Link in Google Kalender, Apple Kalender (iPhone/Mac), Outlook, Thunderbird, Android (ICSx⁵) und weiteren Programmen eingebunden. Die ICS-Seite verlinkt sie direkt unter dem Abo-Link („Hilfe: Kalender abonnieren …"), sobald `help/pages/de/addons/ics.md` im LMO vorhanden ist. Dieses Addon enthält daher keine Hilfedateien.
+Die Hilfeseite **„ICS-Kalender"** (Deutsch, English, Español, Français, Nederlands) liegt zentral in der Hilfe des LMO unter [liga-manager-online.github.io](https://liga-manager-online.github.io/#addon-ics). Sie wird nicht mehr mit dem LMO ausgeliefert. Dort steht: Was ist der Unterschied zwischen Download und Abo, und wie wird der `webcal://`-Link in Google Kalender, Apple Kalender (iPhone/Mac), Outlook, Thunderbird, Android (ICSx⁵) und weiteren Programmen eingebunden. Die ICS-Seite verlinkt sie direkt unter dem Abo-Link („Hilfe: Kalender abonnieren …"). Dieses Addon enthält daher keine Hilfedateien.
 
 ## Aufruf
 
